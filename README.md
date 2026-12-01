@@ -1,5 +1,18 @@
-﻿# tg-rating-app-frontend
+# tg-rating-app-frontend
 
-Фронтенд приложения рейтинга в Telegram. TypeScript, React, Webpack.
+Фронтенд приложения рейтинга в Telegram.
 
-Часть стека tg-rating-app (вместе с bэкендом и ботом). Краткое экспериментальное приложение без активной разработки.
+## О проекте
+
+Клиентская часть системы рейтинга, взаимодействующая с бэкендом и Telegram-ботом.
+
+## Технологии
+
+- TypeScript, React, Webpack
+
+## Запуск
+
+```bash
+npm install
+npm run dev
+```
